@@ -145,7 +145,7 @@ button {
     width: min(100%, 1440px);
     min-height: calc(100dvh - 4.75rem);
     margin: 0 auto;
-    padding-top: clamp(3rem, 6vh, 4.5rem);
+    padding-top: clamp(1rem, 6vh, 4.5rem);
     padding-bottom: 5rem;
     display: flex;
     flex-direction: column;
