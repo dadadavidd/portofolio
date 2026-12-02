@@ -146,12 +146,12 @@ button {
     min-height: calc(100dvh - 4.75rem);
     margin: 0 auto;
     padding-top: clamp(1rem, 6vh, 4.5rem);
-    padding-bottom: 5rem;
+    padding-bottom: 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
-    gap: 1.65rem;
+    gap: 1rem;
     text-align: center;
 }
 
@@ -191,12 +191,12 @@ h1 .gradient-text, h2 .gradient-text {
 
 h1 {
     margin-bottom: 1rem;
-    font-size: clamp(2.75rem, 6vw, 5.5rem);
+    font-size: clamp(1.75rem, 4vw, 4.5rem);
 }
 
 h2 {
     margin-bottom: 1.25rem;
-    font-size: clamp(2.25rem, 4.2vw, 4.3rem);
+    font-size: clamp(2.25rem, 3.2vw, 3.3rem);
 }
 
 h3 {
@@ -210,7 +210,7 @@ h3 {
 }
 
 .hero-role {
-    margin: 0 0 1rem;
+    margin: 0 0 0.2rem;
     font-size: clamp(1.05rem, 2.1vw, 1.45rem);
     line-height: 1.5;
 }
@@ -225,8 +225,8 @@ h3 {
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 1.15rem 1.75rem;
-    margin-top: 2rem;
+    gap: 1rem 1.5rem;
+    margin-top: 1rem;
 }
 
 .button {
@@ -262,7 +262,7 @@ h3 {
 }
 
 .portrait {
-    width: clamp(9.5rem, 18vw, 14rem);
+    width: clamp(8rem, 15vw, 12rem);
     margin: 0;
     padding: .3rem;
     border: 1px solid var(--line);
@@ -282,7 +282,7 @@ h3 {
     width: min(100%, 440rem);
     display: flex;
     align-items: center;
-    gap: .45rem;
+    gap: .35rem;
     padding: .4rem .6rem;
     border: 1px solid rgba(184, 201, 216, .18);
     border-radius: .65rem;
@@ -520,6 +520,10 @@ h3 {
     color: var(--muted);
 }
 
+
+.highlight{
+    color: var(--accent);
+}
 .projects {
   padding: 4rem 1.5rem;
 }
