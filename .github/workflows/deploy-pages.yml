@@ -36,7 +36,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir dist
-          cp index.html script.js style.css tailwind.css dist/
+          cp index.html script.js tailwind.css dist/
           cp -r image dist/image
 
       - name: Configure GitHub Pages
